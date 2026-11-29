@@ -1,0 +1,419 @@
+title_top: "Giải thích về"
+title_bottom: "Đảo nợ trong tài chính"
+output_name: "giai_ma_dao_no_v2"
+voice: "vi-VN-NamMinhNeural"
+rate: "+15%"
+fps: 30
+subtitles: true
+cover_scene: "01_bank_deadline"
+# bgm_file: "assets/bgm/lofi_chill.mp3"
+
+scenes:
+  # --- PHẦN 1: HOOK NHỊP NHANH (Cảnh 1-5) ---
+  - id: 1
+    bg: "01_bank_deadline"
+    camera: "zoom_in"
+    transition: "zoom"
+    headline: "KHOẢN NỢ 1 TỶ ĐẾN HẠN!"
+    sfx: "whoosh"
+    text: "Anh Hùng vay ngân hàng 1 tỷ đồng để làm ăn. Đến ngày đáo hạn, anh phải trả đủ 1 tỷ tiền gốc. Nhưng kẹt nỗi, toàn bộ tiền đang nằm trong hàng tồn kho, trong ví chỉ còn vài chục triệu."
+
+  - id: 2
+    bg: "02_hot_loan"
+    camera: "pan_right"
+    pose: "pose_03_shock.png"
+    pose_side: "left"
+    transition: "slide_left"
+    headline: "VAY NÓNG 3 NGÀY ĐÁO HẠN"
+    subline: "PHÍ 0.3% / NGÀY = 9 TRIỆU!"
+    subline_trigger: "3 ngày"
+    sfx: "pop"
+    text: "Thế là anh Hùng gọi ngay dịch vụ đáo hạn bên ngoài, vay nóng 1 tỷ trong đúng 3 ngày với phí 0,3 phần trăm mỗi ngày để nộp vào ngân hàng xóa sổ khoản nợ cũ."
+
+  - id: 3
+    bg: "grid"
+    pose: "pose_01_explain.png"
+    pose_side: "left"
+    transition: "slide_up"
+    flow_title: "VÒNG XOAY ĐẢO NỢ KINH ĐIỂN"
+    flow:
+      - "1. Vay nóng ngoài 1 Tỷ (3 ngày)"
+      - "2. Nộp trả sạch nợ cũ Ngân hàng"
+      - "3. Ngân hàng giải ngân lại 1 Tỷ mới"
+      - "4. Trả bên vay nóng + 9 triệu phí"
+    sfx: "chaching"
+    text: "Hai ngày sau, ngân hàng giải ngân lại khoản vay mới đúng 1 tỷ đồng. Anh rút tiền trả lại bên vay nóng cộng 9 triệu tiền phí. Nợ cũ biến mất, nợ mới xuất hiện!"
+
+  - id: 4
+    bg: "02_hot_loan"
+    camera: "zoom_out"
+    pose: "pose_02_coffee.png"
+    pose_side: "right"
+    transition: "cut"
+    headline: "BẠN VỪA CHỨNG KIẾN:"
+    subline: "MỘT PHA ĐẢO NỢ KINH ĐIỂN!"
+    subline_trigger: "Đảo nợ"
+    sfx: "ding"
+    text: "Chúc mừng, bạn vừa chứng kiến một pha Đảo nợ kinh điển! Nghe thì có vẻ hơi lách luật và đầy rủi ro, đúng không?"
+
+  - id: 5
+    bg: "01_bank_deadline_blur"
+    pose: "pose_08_magnifier.png"
+    pose_side: "left"
+    transition: "zoom"
+    headline: "ĐẢO NỢ TRONG TÀI CHÍNH"
+    subline: "VŨ KHÍ THÔNG MINH HAY BOM HẸN GIỜ?"
+    subline_trigger: "quả bom"
+    sfx: "whoosh"
+    text: "Nhưng sự thật sẽ khiến bạn ngã ngửa: từ chủ shop đầu ngõ, tập đoàn bất động sản tỷ đô, cho đến cả Chính phủ Mỹ đều đang đảo nợ mỗi ngày! Hôm nay, hãy giải mã: Đảo nợ là vũ khí thông minh hay quả bom hẹn giờ?"
+
+  # --- PHẦN 2: PHÂN BIỆT 2 BẢN CHẤT (Cảnh 6-10) ---
+  - id: 6
+    bg: "grid"
+    pose: "pose_05_mic.png"
+    pose_side: "left"
+    transition: "slide_left"
+    tiers:
+      title: "2 BẢN CHẤT CỦA ĐẢO NỢ"
+      items:
+        - { name: "REFINANCING", price: "TỐT", desc: "Hạ lãi suất, giảm áp lực", color: [46, 125, 50], badge: "THÔNG MINH", highlight: true }
+        - { name: "ROLLOVER", price: "RỦI RO", desc: "Bí tiền, xoay nợ kéo dài", color: [198, 40, 40] }
+    sfx: "ding"
+    text: "Trước hết, đừng vội nghĩ đảo nợ lúc nào cũng xấu. Trong tài chính quốc tế, người ta tách hành động vay mới trả cũ thành 2 khái niệm hoàn toàn khác nhau: Refinancing và Rollover."
+
+  - id: 7
+    bg: "03_refinance_banks"
+    camera: "pan_right"
+    transition: "slide_left"
+    headline: "1. TÁI CẤU TRÚC NỢ (REFINANCING)"
+    sfx: "pop"
+    text: "Loại thứ nhất là Tái cấu trúc nợ, tức Debt Refinancing. Giả sử năm ngoái bạn vay mua nhà 2 tỷ ở ngân hàng A với lãi suất 12 phần trăm. Năm nay lãi suất giảm, ngân hàng B chào vay chỉ 7,5 phần trăm."
+
+  - id: 8
+    bg: "grid"
+    pose: "pose_09_cash.png"
+    pose_side: "left"
+    transition: "slide_up"
+    math_box:
+      title: "TIẾT KIỆM NHỜ REFINANCING (VAY 2 TỶ)"
+      rows:
+        - "Ngân hàng A (12%): 240 TRIỆU / NĂM"
+        - "Ngân hàng B (7.5%): 150 TRIỆU / NĂM"
+        - "TIẾT KIỆM NGAY 90 TRIỆU / NĂM!"
+      triggers:
+        - "240"
+        - "150"
+        - "tiết kiệm"
+    sfx: "chaching"
+    text: "Bạn vay 2 tỷ từ ngân hàng B tất toán sạch khoản nợ ở ngân hàng A. Lãi vay giảm từ 240 triệu xuống còn 150 triệu mỗi năm. Chỉ bằng một cú đảo nợ hợp pháp, bạn tiết kiệm ngay 90 triệu đồng mỗi năm!"
+
+  - id: 9
+    bg: "03_refinance_banks"
+    camera: "zoom_in"
+    pose: "pose_07_thumbsup.png"
+    pose_side: "right"
+    transition: "cut"
+    def_box:
+      color: [46, 125, 50]
+      title: "ĐẢO NỢ ĐỂ TỐI ƯU VỐN"
+      subtitle: "NƯỚC CỜ CỦA NGƯỜI GIÀU"
+      body: "Người giàu luôn theo sát lãi suất thị trường để chuyển nợ sang nơi rẻ hơn, giảm chi phí tài chính!"
+      trigger_word: "người giàu"
+    sfx: "ding"
+    text: "Đó chính là cách người giàu dùng đảo nợ để tối ưu vốn. Họ không chạy trốn nợ, họ chỉ đổi khoản nợ đắt thành khoản nợ rẻ hơn!"
+
+  - id: 10
+    bg: "paper"
+    pose: "pose_10_think.png"
+    pose_side: "left"
+    transition: "slide_left"
+    def_box:
+      color: [198, 40, 40]
+      title: "XOAY VÒNG NỢ (DEBT ROLLOVER)"
+      subtitle: "CON DAO HAI LƯỠI"
+      body: "Vay nợ mới trả nợ cũ đến hạn chỉ vì KHÔNG CÓ TIỀN TRẢ, không hề làm giảm áp lực lãi vay!"
+      trigger_word: "Rollover"
+    sfx: "thud"
+    text: "Loại thứ hai mới là thứ khiến nhiều người toát mồ hôi: Xoay vòng nợ, hay Debt Rollover. Vay mới trả cũ chỉ vì bạn thực sự không có tiền mặt, chứ không phải để giảm lãi suất."
+
+  # --- PHẦN 3: 3 CẤP ĐỘ ĐẢO NỢ (Cảnh 11-20) ---
+  - id: 11
+    bg: "grid"
+    pose: "pose_01_explain.png"
+    pose_side: "left"
+    transition: "zoom"
+    tiers:
+      title: "3 CẤP ĐỘ ĐẢO NỢ THỰC TẾ"
+      items:
+        - { name: "CÁ NHÂN", price: "VÀI CHỤC TR", desc: "Thẻ tín dụng, sổ đỏ", color: [21, 101, 192] }
+        - { name: "DOANH NGHIỆP", price: "NGHÌN TỶ", desc: "Trái phiếu BĐS", color: [94, 53, 177], highlight: true }
+        - { name: "QUỐC GIA", price: "NGHÌN TỶ $", desc: "Trái phiếu Chính phủ", color: [0, 131, 143] }
+    sfx: "ding"
+    text: "Trong thực tế, trò chơi đảo nợ diễn ra ở đủ mọi quy mô, chia thành 3 cấp độ từ nhỏ đến khổng lồ: Cá nhân, Doanh nghiệp, và Quốc gia."
+
+  - id: 12
+    bg: "04_credit_card_pos"
+    camera: "zoom_in"
+    transition: "slide_left"
+    headline: "CẤP ĐỘ 1: ĐÁO HẠN THẺ TÍN DỤNG"
+    sfx: "pop"
+    text: "Ở cấp độ cá nhân, phổ biến nhất là đáo hạn thẻ tín dụng. Đến kỳ sao kê không đủ tiền trả, nhiều người mang thẻ ra dịch vụ quẹt máy POS chui để lấy tiền nạp vào thẻ, chịu phí 1,5 đến 2 phần trăm mỗi tháng."
+
+  - id: 13
+    bg: "04_credit_card_pos"
+    camera: "pan_left"
+    pose: "pose_03_shock.png"
+    pose_side: "left"
+    transition: "cut"
+    badges:
+      - "LÃI THỰC: 24% / NĂM!"
+      - "NGUY CƠ KHÓA THẺ VĨNH VIỄN"
+      - "DÍNH NỢ XẤU CIC"
+    badge_triggers:
+      - "24"
+      - "khóa thẻ"
+      - "nợ xấu"
+    sfx: "thud"
+    text: "Nghe 2 phần trăm tưởng nhỏ, nhưng nhân lên 12 tháng là lãi suất thực lên tới 24 phần trăm một năm, chưa kể rủi ro bị ngân hàng khóa thẻ và liệt vào danh sách nợ xấu vì giao dịch khống!"
+
+  - id: 14
+    bg: "grid"
+    pose: "pose_04_laptop.png"
+    pose_side: "left"
+    transition: "slide_up"
+    chart:
+      title: "SO SÁNH LÃI SUẤT THỰC / NĂM (%)"
+      unit: "%"
+      bars:
+        - { label: "Gửi tiết kiệm", value: 6, color: [144, 164, 174] }
+        - { label: "Vay mua nhà", value: 9, color: [100, 181, 246] }
+        - { label: "Đáo hạn thẻ POS", value: 24, color: [239, 83, 80] }
+    sfx: "ding"
+    text: "Nhìn biểu đồ này bạn sẽ giật mình: chi phí đáo hạn thẻ tín dụng cao gấp 4 lần lãi gửi tiết kiệm, âm thầm bào mòn sạch tiền lương hàng tháng của bạn!"
+
+  - id: 15
+    bg: "05_corporate_bonds"
+    camera: "pan_right"
+    transition: "slide_left"
+    headline: "CẤP ĐỘ 2: TRÁI PHIẾU DOANH NGHIỆP"
+    sfx: "whoosh"
+    text: "Lên cấp độ doanh nghiệp, đặc biệt là giới bất động sản, cuộc chơi tính bằng nghìn tỷ. Doanh nghiệp phát hành lô trái phiếu 500 tỷ kỳ hạn 3 năm để xây dự án."
+
+  - id: 16
+    bg: "05_corporate_bonds"
+    camera: "zoom_out"
+    pose: "pose_08_magnifier.png"
+    pose_side: "right"
+    transition: "cut"
+    def_box:
+      color: [94, 53, 177]
+      title: "TRÁI PHIẾU MỚI TRẢ NỢ CŨ"
+      subtitle: "CUỘC CHƠI NGHÌN TỶ CỦA BĐS"
+      body: "Dự án vướng pháp lý chưa bán được → Phát hành lô mới 600 tỷ lãi cao hơn trả lô cũ 500 tỷ!"
+      trigger_word: "600 tỷ"
+    sfx: "chaching"
+    text: "Ba năm sau, dự án vẫn vướng pháp lý chưa bán được nhà, nhưng trái phiếu đã đến ngày đáo hạn. Giải pháp của họ là phát hành tiếp lô trái phiếu mới 600 tỷ lãi cao hơn để trả cho chủ nợ cũ!"
+
+  - id: 17
+    bg: "06_us_debt_gov"
+    camera: "zoom_in"
+    transition: "slide_left"
+    headline: "CẤP ĐỘ 3: TRÙM CUỐI — CHÍNH PHỦ MỸ!"
+    sfx: "ding"
+    text: "Nhưng trùm cuối của môn đảo nợ lại chính là các Chính phủ, điển hình là nước Mỹ! Nợ công của Mỹ đã vượt mốc 35 nghìn tỷ đô la và hầu như không bao giờ giảm xuống."
+
+  - id: 18
+    bg: "06_us_debt_gov"
+    camera: "pan_diag"
+    pose: "pose_02_coffee.png"
+    pose_side: "left"
+    transition: "cut"
+    def_box:
+      color: [0, 131, 143]
+      title: "TẠI SAO MỸ ĐẢO NỢ KHÔNG SẬP?"
+      subtitle: "ĐẶC QUYỀN ĐỒNG ĐÔ LA (USD)"
+      body: "Phát hành trái phiếu mới trả gốc cũ nhờ nắm đồng tiền dự trữ toàn cầu & niềm tin tuyệt đối!"
+      trigger_word: "đô la"
+    sfx: "pop"
+    text: "Khi trái phiếu Chính phủ Mỹ đến hạn, Bộ Tài chính chỉ việc phát hành đợt trái phiếu mới bán cho toàn cầu để trả nợ cũ. Tại sao Mỹ đảo nợ hàng chục năm không sập? Vì họ nắm đồng đô la dự trữ toàn cầu và niềm tin tuyệt đối!"
+
+  # --- PHẦN 4: ZOMBIE COMPANY & LÃI KÉP NGƯỢC (Cảnh 19-24) ---
+  - id: 19
+    bg: "paper"
+    pose: "pose_08_magnifier.png"
+    pose_side: "left"
+    transition: "slide_left"
+    headline: "RANH GIỚI SỐNG CÒN:"
+    subline: "DÒNG TIỀN (CASH FLOW)"
+    subline_trigger: "Dòng tiền"
+    sfx: "ding"
+    text: "Vậy ranh giới giữa một thiên tài tài chính và một kẻ sắp phá sản khi đảo nợ nằm ở đâu? Câu trả lời chỉ gói gọn trong một chữ: Dòng tiền, tức Cash Flow."
+
+  - id: 20
+    bg: "10_smart_finance_shield"
+    camera: "pan_right"
+    pose: "pose_07_thumbsup.png"
+    pose_side: "left"
+    transition: "slide_left"
+    def_box:
+      color: [46, 125, 50]
+      title: "ĐẢO NỢ THÔNG MINH"
+      subtitle: "DÒNG TIỀN DƯƠNG + HẠ LÃI SUẤT"
+      body: "Kinh doanh có lãi > lãi vay. Đảo nợ chỉ để hạ chi phí vốn hoặc khớp kỳ hạn thu tiền."
+      trigger_word: "dòng tiền"
+    sfx: "pop"
+    text: "Đảo nợ là nước cờ thông minh khi kinh doanh của bạn vẫn tạo ra dòng tiền dương, tài sản sinh lời cao hơn lãi vay, và bạn đảo nợ để hạ lãi suất hoặc kéo giãn kỳ hạn cho khớp lịch thu tiền."
+
+  - id: 21
+    bg: "07_zombie_company"
+    camera: "zoom_in"
+    transition: "slide_left"
+    headline: "DOANH NGHIỆP XÁC SỐNG (ZOMBIE COMPANY)"
+    sfx: "thud"
+    mood: "serious"
+    text: "Ngược lại, đảo nợ biến thành quả bom hẹn giờ khi doanh nghiệp đã lỗ triền miên, không còn tự trả nổi tiền lãi. Kinh tế học gọi đó là những Doanh nghiệp xác sống!"
+
+  - id: 22
+    bg: "07_zombie_company"
+    camera: "pan_left"
+    pose: "pose_12_cry.png"
+    pose_side: "left"
+    transition: "cut"
+    def_box:
+      color: [198, 40, 40]
+      title: "ZOMBIE COMPANY LÀ GÌ?"
+      subtitle: "BÊN NGOÀI HÀO NHOÁNG — BÊN TRONG RỖNG RUỘT"
+      body: "Văn phòng vẫn sáng đèn nhưng toàn bộ lợi nhuận làm ra không đủ trả tiền lãi ngân hàng!"
+      trigger_word: "lợi nhuận"
+    sfx: "thud"
+    mood: "serious"
+    text: "Nhìn bên ngoài văn phòng vẫn hào nhoáng sáng đèn, nhưng thực chất toàn bộ lợi nhuận làm ra không đủ trả tiền lãi ngân hàng, chỉ sống lay lắt nhờ vay nợ mới đắp nợ cũ!"
+
+  - id: 23
+    bg: "grid"
+    pose: "pose_03_shock.png"
+    pose_side: "left"
+    transition: "slide_up"
+    curve:
+      title: "HIỆU ỨNG LÃI KÉP NGƯỢC (18%/NĂM)"
+      points:
+        - { x: 320, y: 270, label: "Năm 1 (100đ)" }
+        - { x: 425, y: 235, label: "Năm 2 (118đ)" }
+        - { x: 530, y: 185, label: "Năm 3 (139đ)" }
+        - { x: 635, y: 115, label: "Năm 5 (194đ!)", negative: true }
+    sfx: "thud"
+    mood: "serious"
+    text: "Khi rơi vào vòng xoáy này, hiệu ứng Lãi kép ngược sẽ bóp nghẹt bạn. Năm 1 nợ 100 đồng. Năm 2 cộng lãi thành 118 đồng. Đến năm thứ 5 nợ phình gấp đôi lên gần 200 đồng, trong khi tài sản không hề tăng thêm!"
+
+  # --- PHẦN 5: CÚ SẬP DOMINO & EVERGRANDE (Cảnh 24-28) ---
+  - id: 24
+    bg: "grid"
+    pose: "pose_11_stop.png"
+    pose_side: "left"
+    transition: "zoom"
+    headline: "KHOAN ĐÃ!"
+    subline: "BẠN KHÔNG CÓ MÁY IN TIỀN NHƯ MỸ!"
+    subline_trigger: "máy in tiền"
+    sfx: "thud"
+    mood: "serious"
+    text: "Khoan đã! Nhiều người bảo: Cứ đảo nợ mãi như Chính phủ Mỹ thì có sao đâu? Sai lầm chết người! Cá nhân và doanh nghiệp không có máy in tiền!"
+
+  - id: 25
+    bg: "08_domino_collapse"
+    camera: "pan_diag"
+    transition: "slide_left"
+    headline: "KHI DÒNG TIỀN MỚI BỊ CẮT ĐỨT!"
+    sfx: "thud"
+    mood: "serious"
+    text: "Trò chơi đảo nợ chỉ tồn tại khi thị trường còn dồi dào tiền rẻ. Chỉ cần ngân hàng tăng lãi suất, siết room tín dụng, hoặc nhà đầu tư mất niềm tin không mua trái phiếu mới nữa..."
+
+  - id: 26
+    bg: "08_domino_collapse"
+    camera: "zoom_in"
+    pose: "pose_03_shock.png"
+    pose_side: "left"
+    transition: "cut"
+    def_box:
+      color: [198, 40, 40]
+      title: "CÚ SỐC THANH KHOẢN"
+      subtitle: "(LIQUIDITY CRUNCH)"
+      body: "Dù sở hữu nghìn tỷ đất đai, không kịp bán ra tiền mặt trả nợ đến hạn vẫn tuyên bố VỠ NỢ!"
+      trigger_word: "thanh khoản"
+    sfx: "thud"
+    mood: "serious"
+    text: "Ngay lập tức xảy ra Cú sốc thanh khoản! Dù trên sổ sách bạn sở hữu hàng nghìn tỷ đất đai, nhưng không kịp bán ra tiền mặt trả nợ đến hạn, bạn vẫn vỡ nợ dây chuyền!"
+
+  - id: 27
+    bg: "09_evergrande_tower"
+    camera: "zoom_in"
+    transition: "slide_left"
+    headline: "EVERGRANDE: CÚ SẬP 300 TỶ USD!"
+    sfx: "whoosh"
+    mood: "serious"
+    text: "Bài học đắt giá nhất chính là sự sụp đổ của gã khổng lồ bất động sản Evergrande tại Trung Quốc với khoản nợ khổng lồ hơn 300 tỷ đô la!"
+
+  - id: 28
+    bg: "09_evergrande_tower"
+    camera: "pan_left"
+    pose: "pose_12_cry.png"
+    pose_side: "right"
+    transition: "cut"
+    headline: "1 KỊCH BẢN DUY NHẤT:"
+    subline: "VÒNG ĐẢO NỢ BỊ ĐỨT GÃY ĐỘT NGỘT!"
+    subline_trigger: "đứt gãy"
+    sfx: "thud"
+    mood: "serious"
+    text: "Hay làn sóng vỡ nợ trái phiếu từng làm chao đảo thị trường. Tất cả đều bắt nguồn từ một kịch bản duy nhất: vòng đảo nợ bị đứt gãy đột ngột!"
+
+  # --- PHẦN 6: BÀI HỌC & 3 NGUYÊN TẮC VÀNG (Cảnh 29-32) ---
+  - id: 29
+    bg: "paper"
+    pose: "pose_01_explain.png"
+    pose_side: "left"
+    transition: "slide_left"
+    headline: "THUỐC GIẢM ĐAU TÀI CHÍNH"
+    subline: "DÙNG ĐÚNG = CỨU NGUY • LẠM DỤNG = THUỐC ĐỘC"
+    subline_trigger: "thuốc độc"
+    sfx: "ding"
+    text: "Tóm lại, đảo nợ giống như liều thuốc giảm đau trong tài chính. Dùng đúng lúc để hạ lãi suất, nó cứu nguy cả gia tài. Nhưng lạm dụng nó để che giấu một mô hình đang chảy máu, nó sẽ biến thành thuốc độc."
+
+  - id: 30
+    bg: "grid"
+    pose: "pose_07_thumbsup.png"
+    pose_side: "left"
+    transition: "slide_up"
+    math_box:
+      title: "3 NGUYÊN TẮC VÀNG TRƯỚC KHI ĐẢO NỢ"
+      rows:
+        - "1. Lãi suất khoản mới PHẢI thấp hơn cũ"
+        - "2. Dòng tiền thực đủ sức trả gốc & lãi"
+        - "3. Có phương án dự phòng nếu bị siết vốn"
+      triggers:
+        - "Lãi suất"
+        - "Dòng tiền"
+        - "dự phòng"
+    sfx: "ding"
+    text: "Trước khi vay mới trả cũ, hãy tự kiểm tra 3 nguyên tắc sống còn: Thứ nhất, Lãi suất khoản mới có thấp hơn khoản cũ không? Thứ hai, Dòng tiền thực tế có đủ trả gốc và lãi không? Thứ ba, bạn có phương án dự phòng nếu bị siết vốn ngày mai không?"
+
+  - id: 31
+    bg: "10_smart_finance_shield"
+    camera: "zoom_in"
+    pose: "pose_09_cash.png"
+    pose_side: "right"
+    transition: "slide_left"
+    headline: "LÀM CHỦ NỢ — ĐỪNG ĐỂ NỢ LÀM CHỦ!"
+    subline: "DÒNG TIỀN LÀ VUA!"
+    subline_trigger: "làm chủ"
+    sfx: "chaching"
+    text: "Hiểu đúng bản chất đảo nợ, bạn sẽ biết cách làm chủ đòn bẩy tài chính thay vì trở thành nô lệ của lãi suất!"
+
+  - id: 32
+    bg: "01_bank_deadline_blur"
+    pose: "pose_05_mic.png"
+    pose_side: "left"
+    transition: "zoom"
+    headline: "BẠN MUỐN GIẢI MÃ TỪ KHÓA NÀO?"
+    subline: "BÁN KHỐNG • RỬA TIỀN • LẠM PHÁT? COMMENT NHÉ!"
+    subline_trigger: "Comment"
+    sfx: "pop"
+    text: "Còn bạn, bạn đã từng chứng kiến câu chuyện đáo hạn thẻ hay đảo nợ nào ngoài đời thực chưa? Bạn muốn mình giải mã từ khóa tài chính nào tiếp theo, như Bán khống, Rửa tiền hay Lạm phát? Comment ngay bên dưới nhé!"

@@ -1,0 +1,429 @@
+title_top: "Giải thích về"
+title_bottom: "Kinh tế học Buffet 199K"
+output_name: "buffet_199k_v2"
+voice: "vi-VN-NamMinhNeural"
+rate: "+15%"
+fps: 30
+subtitles: true
+cover_scene: "01_buffet_entrance"
+# bgm_file: "assets/bgm/lofi_chill.mp3"   # Bỏ comment khi bạn thả file nhạc lofi thật vào assets/bgm/
+
+scenes:
+  - id: 1
+    bg: "01_buffet_entrance"
+    camera: "zoom_in"
+    transition: "zoom"
+    headline: "CHIẾN THẦN BUFFET 199K"
+    sfx: "whoosh"
+    text: "Mỗi lần rủ nhau đi ăn Buffet 199 nghìn, tôi cá là trong nhóm bạn kiểu gì cũng có một chiến thần tuyên bố hùng hồn: Hôm nay tao nhịn đói từ sáng, vào đó tuyệt đối không ăn cơm, chỉ gắp thịt bò Mỹ với tôm sú, ăn cho sập quán luôn!"
+
+  - id: 2
+    bg: "01_buffet_entrance_blur"
+    pose: "pose_02_coffee.png"
+    pose_side: "left"
+    transition: "slide_left"
+    headline: "TƯỞNG ĂN LỜI 400K?!"
+    subline: "NHƯNG SỰ THẬT THÌ SAO?"
+    subline_trigger: "tự hào"
+    sfx: "pop"
+    text: "Hai tiếng sau, bạn ôm cái bụng căng như trống bước ra khỏi cửa, thở không ra hơi nhưng lòng đầy tự hào: Chuyến này chắc chắn mình ăn lời của chủ quán ít nhất 400 nghìn!"
+
+  - id: 3
+    bg: "paper"
+    pose: "pose_09_cash.png"
+    pose_side: "right"
+    transition: "slide_left"
+    headline: "CHỦ QUÁN VẪN LÃI ĐẬM!"
+    subline: "BIÊN LỢI NHUẬN CỰC KHỦNG"
+    subline_trigger: "mỉm cười"
+    sfx: "chaching"
+    text: "Xin lỗi phải nói sự thật phũ phàng này: ngay lúc bạn đang tự hào vì ăn lỗ vốn của quán, thì đằng sau quầy thu ngân, chủ quán Buffet đang mỉm cười rất tươi, vì họ vừa kiếm lời còn cao hơn cả nhà hàng gọi món!"
+
+  - id: 4
+    bg: "01_buffet_entrance_blur"
+    pose: "pose_08_magnifier.png"
+    pose_side: "left"
+    transition: "zoom"
+    headline: "GIẢI MÃ KINH TẾ HỌC"
+    subline: "BẪY BUFFET 199K"
+    subline_trigger: "kính lúp"
+    sfx: "ding"
+    text: "Làm sao một suất ăn thả ga 199 nghìn lại có thể sinh lời khủng đến vậy? Hôm nay, hãy cầm kính lúp lên và bóc tách từng đồng một trong Đế chế kinh tế học của Buffet!"
+
+  - id: 5
+    bg: "02_wholesale_meat"
+    camera: "pan_right"
+    pose: "pose_10_think.png"
+    pose_side: "left"
+    transition: "slide_left"
+    headline: "BÓC TÁCH UNIT ECONOMICS"
+    subline: "GIÁ VỐN THỰC SỰ LÀ BAO NHIÊU?"
+    subline_trigger: "300 nghìn"
+    sfx: "pop"
+    text: "Đầu tiên, hãy bỏ cảm tính sang một bên và nhìn vào Kinh tế đơn vị, tức Unit Economics của một suất Buffet. Bạn hay nghĩ: mình ăn hết 5 đĩa thịt bò, ra siêu thị mua chỗ đó chắc phải mất 300 nghìn!"
+
+  - id: 6
+    bg: "02_wholesale_meat"
+    camera: "pan_left"
+    transition: "cut"
+    headline: "MUA LẺ SIÊU THỊ vs NHẬP SỈ CONTAINER"
+    sfx: "whoosh"
+    text: "Nhầm to rồi! Bạn mua lẻ nửa ký ba chỉ bò Mỹ ở siêu thị với giá 150 đến 180 nghìn. Nhưng các chuỗi Buffet lớn nhập trực tiếp theo tấn, theo container thịt đông lạnh từ nguồn sỉ."
+
+  - id: 7
+    bg: "grid"
+    pose: "pose_04_laptop.png"
+    pose_side: "left"
+    transition: "slide_up"
+    sfx: "ding"
+    math_box:
+      title: "GIÁ NHẬP SỈ THỰC TẾ"
+      rows:
+        - "Mua lẻ siêu thị: ~320.000Đ / KG"
+        - "Chuỗi nhập sỉ: ~120.000Đ / KG"
+        - "CHỈ ~12.000Đ / 1 LẠNG BÒ MỸ!"
+      triggers:
+        - "Giá vốn"
+        - "nhập sỉ"
+        - "11 nghìn"
+    text: "Giá vốn thực tế của một ký ba chỉ bò Mỹ nhập sỉ chỉ rơi vào khoảng 110 đến 135 nghìn đồng, tức là chỉ hơn 11 nghìn cho một lạng thịt!"
+
+  - id: 8
+    bg: "paper"
+    pose: "pose_01_explain.png"
+    pose_side: "left"
+    transition: "slide_left"
+    sfx: "pop"
+    def_box:
+      color: [21, 101, 192]
+      title: "GIỚI HẠN SINH HỌC DẠ DÀY"
+      subtitle: "SỨC ĂN TRUNG BÌNH: 500G - 700G"
+      body: "Bao gồm tất cả: thịt nướng, rau, nấm, kim chi, súp và tráng miệng. Rất hiếm ai ăn vượt quá 1kg!"
+      trigger_word: "dạ dày"
+    text: "Bây giờ hãy tính sức ăn trung bình của một người trưởng thành. Dù bạn có nhịn đói từ sáng, dung tích dạ dày con người khi giãn tối đa cũng chỉ khoảng 1 đến 1,5 lít, tương đương tối đa 500 đến 700 gram tổng đồ ăn."
+
+  - id: 9
+    bg: "grid"
+    pose: "pose_03_shock.png"
+    pose_side: "left"
+    transition: "zoom"
+    sfx: "chaching"
+    chart:
+      title: "GIÁ VỐN vs GIÁ VÉ BUFFET (NGHÌN ĐỒNG)"
+      unit: "K"
+      bars:
+        - { label: "Giá vốn (COGS)", value: 65, color: [255, 183, 77] }
+        - { label: "Giá vé thu về", value: 199, color: [76, 175, 80] }
+    text: "Giả sử trong đó có tới 400 gram là thịt bò và hải sản, cộng thêm rau, nước sốt và tráng miệng, thì tổng giá vốn nguyên liệu cho một khách ăn khỏe chỉ rơi vào khoảng 60 đến 75 nghìn đồng!"
+
+  - id: 10
+    bg: "grid"
+    pose: "pose_02_coffee.png"
+    pose_side: "right"
+    transition: "cut"
+    headline: "GIÁ VỐN CHỈ ~33%!"
+    subline: "CHỦ QUÁN CHƯA BAO GIỜ LỖ"
+    subline_trigger: "chưa tới"
+    sfx: "pop"
+    text: "Thu về 199 nghìn, giá vốn nguyên liệu thực tế chưa tới 35 phần trăm! Bạn thấy chủ quán lỗ chỗ nào chưa?"
+
+  - id: 11
+    bg: "03_buffet_line"
+    camera: "pan_diag"
+    pose: "pose_08_magnifier.png"
+    pose_side: "left"
+    transition: "slide_left"
+    sfx: "ding"
+    def_box:
+      color: [94, 53, 177]
+      title: "KIẾN TRÚC LỰA CHỌN"
+      subtitle: "(CHOICE ARCHITECTURE)"
+      body: "Sắp xếp thứ tự món ăn để khách hàng TỰ NGUYỆN chọn món có lợi nhất cho chủ quán!"
+      trigger_word: "Kiến trúc"
+    text: "Nhưng 65 nghìn mới là con số trung bình. Để ép giá vốn xuống thấp hơn nữa, các chủ quán Buffet là bậc thầy của một bộ môn kinh tế học từng đoạt giải Nobel: Kiến trúc lựa chọn, hay Choice Architecture!"
+
+  - id: 12
+    bg: "03_buffet_line"
+    camera: "zoom_in"
+    transition: "cut"
+    headline: "BẪY QUẦY LINE: TINH BỘT ĐỨNG ĐẦU!"
+    sfx: "whoosh"
+    text: "Bạn để ý sơ đồ quầy lấy đồ mà xem. Ngay đầu lối vào, nơi bạn đang đói cồn cào và mất bình tĩnh nhất, luôn là các món tinh bột và đồ chiên rán thơm nức mũi: khoai tây chiên, cơm chiên, mì xào, bánh mì bơ tỏi và súp."
+
+  - id: 13
+    bg: "grid"
+    pose: "pose_01_explain.png"
+    pose_side: "left"
+    transition: "slide_up"
+    flow_title: "THỨ TỰ QUẦY LINE BUFFET"
+    flow:
+      - "1. SÚP & SALAD (ĐẦU QUẦY)"
+      - "2. KHOAI CHIÊN & CƠM"
+      - "3. XÚC XÍCH & GÀ RÁN"
+      - "4. THỊT BÒ & TÔM (CUỐI QUẦY)"
+    sfx: "pop"
+    text: "Trong khi đó, thịt bò ngon và hải sản luôn nằm tít ở cuối dãy, thậm chí phải chờ nhân viên lên từng mẻ nhỏ. Theo phản xạ, 80 phần trăm khách hàng sẽ xúc một chút đồ khai vị cho đỡ đói."
+
+  - id: 14
+    bg: "grid"
+    pose: "pose_03_shock.png"
+    pose_side: "left"
+    transition: "zoom"
+    sfx: "chaching"
+    chart:
+      title: "DUNG TÍCH DẠ DÀY BỊ LẤP ĐẦY (%)"
+      unit: "%"
+      bars:
+        - { label: "Tinh bột giá rẻ", value: 40, color: [255, 183, 77] }
+        - { label: "Thịt & Hải sản", value: 45, color: [239, 83, 80] }
+        - { label: "Nước & Tráng miệng", value: 15, color: [100, 181, 246] }
+    text: "Chỉ cần một bát súp, vài miếng khoai tây chiên và 2 lát bánh mì, bạn vừa tự tay lấp đầy 40 phần trăm dạ dày bằng những nguyên liệu có giá vốn chỉ khoảng 5 nghìn đồng!"
+
+  - id: 15
+    bg: "paper"
+    pose: "pose_02_coffee.png"
+    pose_side: "right"
+    transition: "slide_left"
+    headline: "MUÔI CƠM TO ĐÙNG"
+    subline: "KẸP THỊT BÉ XÍU = TÂM LÝ LƯỜI GẮP!"
+    subline_trigger: "kẹp gắp"
+    sfx: "pop"
+    text: "Chưa hết đâu! Hãy nhìn dụng cụ gắp đồ: muôi múc súp, múc cơm thì sâu và to đùng; nhưng kẹp gắp tôm và thịt bò thì nhỏ xíu, chỉ gắp được từng miếng mỏng tang. Não người rất lười phải đứng gắp lặp đi lặp lại 20 lần trước ánh mắt người xếp hàng sau lưng, thế là bạn tự động lấy ít thịt hơn!"
+
+  - id: 16
+    bg: "04_decoy_menu"
+    camera: "zoom_in"
+    transition: "slide_left"
+    headline: "BẪY MENU: HIỆU ỨNG CHIM MỒI"
+    sfx: "whoosh"
+    text: "Bây giờ hãy nói đến cái bẫy tinh vi nhất mà hầu như ai đi ăn Buffet cũng từng dính: Hiệu ứng chim mồi, hay Decoy Effect!"
+
+  - id: 17
+    bg: "grid"
+    pose: "pose_08_magnifier.png"
+    pose_side: "left"
+    transition: "zoom"
+    tiers:
+      title: "BẪY MENU 3 MỨC GIÁ (DECOY)"
+      items:
+        - { name: "CƠ BẢN", price: "199K", desc: "Chỉ thịt heo", color: [69, 90, 100] }
+        - { name: "ĐẶC BIỆT", price: "269K", desc: "+ Bò Mỹ & Lẩu", color: [198, 40, 40], badge: "BEST CHOICE", highlight: true }
+        - { name: "CAO CẤP", price: "329K", desc: "+ Hải sản VIP", color: [69, 90, 100] }
+    sfx: "ding"
+    text: "Biển quảng cáo ngoài đường treo to đùng chữ: Buffet chỉ từ 199 nghìn! Nhưng khi bạn ngồi vào bàn mở menu ra, bạn sẽ thấy có tới 3 mức giá khác nhau."
+
+  - id: 18
+    bg: "grid"
+    pose: "pose_01_explain.png"
+    pose_side: "left"
+    transition: "cut"
+    tiers:
+      title: "BẪY MENU 3 MỨC GIÁ (DECOY)"
+      items:
+        - { name: "CƠ BẢN", price: "199K", desc: "Chỉ thịt heo", color: [69, 90, 100] }
+        - { name: "ĐẶC BIỆT", price: "269K", desc: "+ Bò Mỹ & Lẩu", color: [198, 40, 40], badge: "BEST CHOICE", highlight: true }
+        - { name: "CAO CẤP", price: "329K", desc: "+ Hải sản VIP", color: [69, 90, 100] }
+    sfx: "pop"
+    text: "Gói 199 nghìn chỉ có thịt heo và vài món cơ bản. Gói 269 nghìn có thêm bò Mỹ, bạch tuộc, lẩu 2 ngăn. Và gói 329 nghìn có thêm hải sản cao cấp."
+
+  - id: 19
+    bg: "04_decoy_menu"
+    camera: "pan_right"
+    pose: "pose_09_cash.png"
+    pose_side: "right"
+    transition: "slide_left"
+    sfx: "chaching"
+    def_box:
+      color: [198, 40, 40]
+      title: "HIỆU ỨNG CHIM MỒI (DECOY)"
+      subtitle: "199K LÀ MỒI — 269K MỚI LÀ ĐÍCH!"
+      body: "Doanh thu/khách tăng +35%, trong khi giá vốn chênh lệch thực tế chỉ tăng thêm ~15K - 20K!"
+      trigger_word: "mồi câu"
+    text: "Tâm lý bạn lúc đó lập tức nhảy số: Đằng nào cũng mất công đi ăn, thêm có 70 nghìn mà được ăn bò Mỹ với hải sản, tội gì ăn gói cơ bản! Chúc mừng, gói 199 nghìn chỉ là mồi câu kéo bạn vào cửa, mục tiêu thật sự chủ quán muốn bán là gói 269 nghìn!"
+
+  - id: 20
+    bg: "grid"
+    pose: "pose_01_explain.png"
+    pose_side: "left"
+    transition: "slide_up"
+    curve:
+      title: "LỢI ÍCH CẬN BIÊN GIẢM DẦN"
+      points:
+        - { x: 320, y: 115, label: "Miếng 1 (10đ)" }
+        - { x: 410, y: 150, label: "Miếng 5 (8đ)" }
+        - { x: 520, y: 235, label: "Miếng 15 (3đ)" }
+        - { x: 635, y: 315, label: "Miếng 25 (-2đ)", negative: true }
+    sfx: "ding"
+    text: "Kể cả khi bạn tỉnh táo vượt qua hết mọi bẫy trên, bạn vẫn phải đối đầu với một quy luật sinh học lẫn kinh tế học không thể chống lại: Quy luật lợi ích cận biên giảm dần!"
+
+  - id: 21
+    bg: "grid"
+    pose: "pose_06_shrug.png"
+    pose_side: "left"
+    transition: "cut"
+    curve:
+      title: "LỢI ÍCH CẬN BIÊN GIẢM DẦN"
+      points:
+        - { x: 320, y: 115, label: "Miếng 1 (10đ)" }
+        - { x: 410, y: 150, label: "Miếng 5 (8đ)" }
+        - { x: 520, y: 235, label: "Miếng 15 (3đ)" }
+        - { x: 635, y: 315, label: "Miếng 25 (-2đ)", negative: true }
+    sfx: "pop"
+    text: "Miếng thịt bò nướng đầu tiên chấm sốt me ngon 10 điểm. Miếng thứ 5 còn 8 điểm. Miếng thứ 15 chỉ còn 3 điểm. Đến miếng thứ 25, vị ngon rơi xuống âm điểm vì cơ thể tiết ra hormone báo no và ngấy mỡ!"
+
+  - id: 22
+    bg: "05_soda_upsell"
+    camera: "zoom_in"
+    transition: "slide_left"
+    headline: "THỊT ƯỚP ĐẬM → KHÁT NƯỚC → GỌI NƯỚC NGỌT!"
+    sfx: "whoosh"
+    text: "Và để đẩy nhanh quá trình ngấy đó, thịt ở quán Buffet luôn được tẩm ướp rất đậm gia vị, hơi mặn hoặc cay nhẹ. Khát nước quá thì phải làm gì? Gọi ngay lon Coca hoặc ly trà đào!"
+
+  - id: 23
+    bg: "05_soda_upsell"
+    camera: "pan_left"
+    pose: "pose_03_shock.png"
+    pose_side: "left"
+    transition: "cut"
+    sfx: "chaching"
+    def_box:
+      color: [0, 131, 143]
+      title: "BÁN CHÉO NƯỚC UỐNG"
+      subtitle: "BIÊN LỢI NHUẬN LÊN TỚI 400%!"
+      body: "Coca nhập 7K → Bán 35K. Nước có ga sinh khí làm đầy bụng nhanh gấp rưỡi → Khách ăn ít thịt hơn!"
+      trigger_word: "nước ngọt"
+    text: "Nhìn kỹ góc dưới menu nhé: 199 nghìn chưa bao gồm thuế VAT và đồ uống! Một lon nước ngọt giá nhập 7 nghìn, bán ra 35 nghìn, biên lợi nhuận lên tới 400 phần trăm!"
+
+  - id: 24
+    bg: "grid"
+    pose: "pose_04_laptop.png"
+    pose_side: "left"
+    transition: "slide_up"
+    sfx: "chaching"
+    math_box:
+      title: "HÓA ĐƠN THỰC TẾ KHI RA VỀ"
+      rows:
+        - "Gói bò Mỹ (Decoy): 269.000Đ"
+        - "Nước ngọt + Khăn lạnh: 40.000Đ"
+        - "Cộng VAT 8% = 334.000Đ / NGƯỜI!"
+      triggers:
+        - "269"
+        - "nước ngọt"
+        - "334"
+    text: "Cộng dồn lại hóa đơn thực tế lúc tính tiền: gói 269 nghìn, cộng nước ngọt 35 nghìn, khăn lạnh 5 nghìn, cộng 8 phần trăm VAT là 334 nghìn đồng! Một cú bán chéo hoàn hảo ở cả hai đầu!"
+
+  - id: 25
+    bg: "06_big_eater_vs_group"
+    camera: "pan_right"
+    transition: "slide_left"
+    headline: "LUẬT SỐ LỚN: 1 CHIẾN THẦN vs 3 NGƯỜI ĂN ÍT"
+    sfx: "pop"
+    text: "Nhiều bạn bảo: Thế gặp mấy ông tập gym ăn một lúc 2 ký thịt thì quán vỡ nợ à? Không hề! Ngành Buffet vận hành dựa trên Luật số lớn, hay Law of Large Numbers."
+
+  - id: 26
+    bg: "06_big_eater_vs_group"
+    camera: "zoom_out"
+    pose: "pose_07_thumbsup.png"
+    pose_side: "right"
+    transition: "cut"
+    sfx: "ding"
+    def_box:
+      color: [46, 125, 50]
+      title: "LUẬT SỐ LỚN & TỰ PHỤC VỤ"
+      subtitle: "CẮT GIẢM 50% NHÂN SỰ PHỤC VỤ"
+      body: "Khách tự đi lấy đồ ăn = Lao động miễn phí cho nhà hàng! Tối ưu chi phí nhân sự cực khủng."
+      trigger_word: "bình quân"
+    text: "Cứ một chiến thần ăn khỏe, thì đi cùng bàn đó luôn có 3 hoặc 4 người ăn rất ít: các bạn nữ sợ tăng cân, người lớn tuổi, hoặc trẻ em ăn vài miếng xúc xích là no. Tính bình quân trên 100 khách một tối, chủ quán luôn thắng!"
+
+  - id: 27
+    bg: "grid"
+    pose: "pose_11_stop.png"
+    pose_side: "left"
+    transition: "zoom"
+    headline: "KHOAN ĐÃ!"
+    subline: "3 TỬ HUYỆT KHIẾN QUÁN BUFFET PHÁ SẢN"
+    subline_trigger: "tử huyệt"
+    sfx: "thud"
+    mood: "serious"
+    text: "Khoan đã! Nghe có vẻ là cỗ máy in tiền, vậy tại sao vẫn có hàng loạt quán Buffet đóng cửa chỉ sau 6 tháng? Vì mô hình này có 3 tử huyệt chết người!"
+
+  - id: 28
+    bg: "07_food_waste_clock"
+    camera: "pan_diag"
+    pose: "pose_12_cry.png"
+    pose_side: "left"
+    transition: "slide_left"
+    badges:
+      - "FOOD WASTE (ĐỒ THỪA)"
+      - "TRỜI MƯA = ĐỔ BỎ HẾT"
+      - "PHẠT TIỀN LẤY THỪA"
+    badge_triggers:
+      - "Lãng phí"
+      - "trời mưa"
+      - "đổ bỏ"
+    sfx: "thud"
+    mood: "serious"
+    text: "Thứ nhất là Lãng phí thực phẩm, hay Food Waste. Quán gọi món chỉ nấu khi có khách đặt, còn Buffet phải bày sẵn cả trăm khay đồ tươi sống. Hôm nào trời mưa vắng khách, toàn bộ đồ bày ra cuối tối phải đổ bỏ, lỗ trắng tay!"
+
+  - id: 29
+    bg: "07_food_waste_clock"
+    camera: "zoom_in"
+    pose: "pose_03_shock.png"
+    pose_side: "right"
+    transition: "cut"
+    sfx: "whoosh"
+    mood: "serious"
+    def_box:
+      color: [198, 40, 40]
+      title: "VÒNG QUAY BÀN (90 PHÚT)"
+      subtitle: "(TABLE TURNOVER RATE)"
+      body: "Khách ngồi quá lâu = Kẹt bàn giờ vàng = Đứt doanh thu. Giới hạn 90 phút là bắt buộc!"
+      trigger_word: "quay vòng"
+    text: "Thứ hai là Tốc độ quay vòng bàn, gọi là Table Turnover Rate. Nếu khách trả 199 nghìn nhưng ngồi buôn chuyện 4 tiếng đồng hồ không về, quán mất trắng 2 lượt khách mới. Đó là lý do các chuỗi lớn luôn giới hạn thời gian ăn tối đa 90 phút!"
+
+  - id: 30
+    bg: "paper"
+    pose: "pose_12_cry.png"
+    pose_side: "left"
+    transition: "slide_left"
+    headline: "CHI PHÍ CỐ ĐỊNH KHỔNG LỒ"
+    subline: "MẶT BẰNG RỘNG + ĐIỆN HÚT MÙI + BẾP TỔNG"
+    subline_trigger: "mặt bằng"
+    sfx: "thud"
+    mood: "serious"
+    text: "Thứ ba là áp lực chi phí cố định khổng lồ. Để bày được quầy line hoành tráng, quán bắt buộc phải thuê mặt bằng rộng hàng trăm mét vuông và gánh hóa đơn điện máy lạnh, hệ thống hút mùi cực khủng mỗi tháng."
+
+  - id: 31
+    bg: "01_buffet_entrance"
+    camera: "zoom_out"
+    pose: "pose_05_mic.png"
+    pose_side: "left"
+    transition: "slide_left"
+    headline: "MUA SỰ TỰ DO TÂM LÝ"
+    subline: "ĂN THẢ GA KHÔNG LO NHÌN GIÁ!"
+    subline_trigger: "tự do"
+    sfx: "ding"
+    text: "Tóm lại, bữa Buffet 199 nghìn không phải là một cuộc chiến ăn thua giữa bạn và chủ quán. Thực chất, bạn đang trả tiền để mua sự tự do tâm lý: cảm giác được ăn thả ga mà không phải lo nhìn giá từng đĩa."
+
+  - id: 32
+    bg: "01_buffet_entrance_blur"
+    pose: "pose_07_thumbsup.png"
+    pose_side: "right"
+    transition: "cut"
+    headline: "WIN - WIN BẰNG KINH TẾ HỌC!"
+    subline: "KHÁCH VUI LÒNG — QUÁN CÓ LÃI"
+    subline_trigger: "chiến thắng"
+    sfx: "chaching"
+    text: "Còn chủ quán thì dùng kinh tế học hành vi, luật số lớn và kỹ thuật định giá để đảm bảo cuộc chơi này luôn có lãi. Một thỏa thuận mà cả hai bên đều cảm thấy mình là người chiến thắng!"
+
+  - id: 33
+    bg: "01_buffet_entrance"
+    camera: "zoom_in"
+    pose: "pose_05_mic.png"
+    pose_side: "left"
+    transition: "zoom"
+    headline: "BẠN THUỘC TEAM NÀO?"
+    subline: "COMMENT CHỦ ĐỀ TẬP TIẾP THEO NHÉ!"
+    subline_trigger: "Comment"
+    sfx: "pop"
+    text: "Còn bạn, mỗi lần đi ăn Buffet bạn thuộc team ăn cho vui hay team quyết tâm gỡ vốn của chủ quán? Và bạn muốn mình dùng kinh tế học giải mã mô hình kinh doanh nào ở tập tiếp theo? Comment ngay bên dưới cho mình biết nhé!"
